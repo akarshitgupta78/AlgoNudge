@@ -1,0 +1,67 @@
+@tailwind components;
+@tailwind utilities;
+
+/* CSS Isolation for Injected Codeforces & LeetCode UI */
+#algonudge-root,
+.algonudge-injected-container {
+  display: inline-block;
+  margin: 8px 0;
+  vertical-align: middle;
+}
+
+.algonudge-modal-root {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  color: #292524 !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
+  letter-spacing: normal !important;
+  word-spacing: normal !important;
+  text-transform: none !important;
+  text-indent: 0 !important;
+  text-shadow: none !important;
+}
+
+.algonudge-modal-root *,
+.algonudge-modal-root *::before,
+.algonudge-modal-root *::after {
+  box-sizing: border-box !important;
+  font-family: inherit;
+}
+
+/* Hard reset host page typography & link overrides that Codeforces injects */
+.algonudge-modal-root div,
+.algonudge-modal-root span,
+.algonudge-modal-root p,
+.algonudge-modal-root h1,
+.algonudge-modal-root h2,
+.algonudge-modal-root h3,
+.algonudge-modal-root h4,
+.algonudge-modal-root button {
+  text-align: left;
+  letter-spacing: normal;
+}
+
+/* Force text colors inside modal to prevent host site styles from overriding */
+.algonudge-modal-root h1,
+.algonudge-modal-root h2,
+.algonudge-modal-root h3 {
+  color: #000000 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.algonudge-modal-root h4 {
+  color: #78716c !important;
+}
+
+.algonudge-modal-root p {
+  color: #292524 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.algonudge-modal-root button {
+  text-transform: none !important;
+  line-height: 1.25 !important;
+}
